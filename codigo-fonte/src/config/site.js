@@ -4,7 +4,7 @@ export const site = {
   razaoSocial: 'NEODO ENGENHARIA LTDA',
   cnpj: '65.317.269/0001-41',
   dominio: 'https://neodo.com.br',
-  descricao: 'Elétrica, eletrônica, automação, software e inteligência artificial para indústria, residências e negócios.',
+  descricao: 'Engenharia eletrotécnica, automação industrial, segurança do trabalho e automação para negócios e residências.',
   email: 'atendimentoneodo@gmail.com',
   telefone: '(85) 98705-3309',
   telefoneIntl: '+55-85-98705-3309',
@@ -27,10 +27,10 @@ export const menu = [
 // Título e descrição de cada página (aparecem no Google e na aba do navegador).
 export const routes = [
   { path: '/', title: 'NEODO Soluções Inteligentes | Engenharia, automação e tecnologia', description: site.descricao },
-  { path: '/solucoes', title: 'Soluções', description: 'Engenharia e conformidade, eletrônica embarcada, automação industrial e IoT, software e IA, e automação para negócios e residências.' },
+  { path: '/solucoes', title: 'Soluções', description: 'Engenharia eletrotécnica, automação industrial, segurança e adequação, automação para negócios e automação residencial.' },
   { path: '/industria', title: 'Indústria', description: 'Automação industrial, retrofit, IoT, visão computacional, dashboards e integração de sistemas para a sua indústria.' },
-  { path: '/negocios', title: 'Negócios', description: 'Software sob demanda, agentes de IA para atendimento, integrações, sites e infraestrutura para empresas.' },
-  { path: '/residencial', title: 'Residencial', description: 'Instalações elétricas, automação residencial, controle por voz, câmeras e segurança para a sua casa.' },
+  { path: '/negocios', title: 'Negócios', description: 'Automação de atendimento, processos operacionais e integração de sistemas para empresas.' },
+  { path: '/residencial', title: 'Residencial', description: 'Automação residencial, controle de ambientes, câmeras e soluções de segurança para a sua casa.' },
   { path: '/sobre', title: 'Sobre', description: 'Conheça a NEODO: engenharia e tecnologia integradas para resolver problemas reais.' },
   { path: '/contato', title: 'Contato', description: 'Fale com a NEODO pelo WhatsApp, e-mail ou formulário e solicite uma proposta.' },
 ];

@@ -286,3 +286,26 @@ a.card:hover .card__seta { transform: translateX(5px); }
 .servicos__lista svg { color: var(--cor-amarelo); flex-shrink: 0; margin-top: 2px; }
 .servicos__acoes { margin-top: 24px; }
 @keyframes abrir-janela { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+
+
+/* ---------- Grade equilibrada para as cinco áreas de atuação ---------- */
+.grade--areas {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+.grade--areas > * { grid-column: span 2; }
+.grade--areas > :nth-child(4) { grid-column: 2 / span 2; }
+.grade--areas > :nth-child(5) { grid-column: 4 / span 2; }
+
+@media (max-width: 1020px) {
+  .grade--areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grade--areas > * { grid-column: auto; }
+  .grade--areas > :nth-child(5) {
+    grid-column: 1 / -1;
+    width: calc(50% - 9px);
+    justify-self: center;
+  }
+}
+@media (max-width: 700px) {
+  .grade--areas { grid-template-columns: 1fr; }
+  .grade--areas > :nth-child(5) { grid-column: auto; width: 100%; }
+}

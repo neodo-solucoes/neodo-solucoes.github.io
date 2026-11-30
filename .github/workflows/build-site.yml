@@ -1,0 +1,52 @@
+name: Build and publish NEODO site
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'codigo-fonte/**'
+      - '.github/workflows/build-site.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'codigo-fonte/**'
+      - '.github/workflows/build-site.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: codigo-fonte/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+        working-directory: codigo-fonte
+
+      - name: Build static site
+        run: npm run build
+        working-directory: codigo-fonte
+
+      - name: Copy generated site to GitHub Pages root
+        if: github.event_name == 'push'
+        run: |
+          cp -a codigo-fonte/dist/site/. .
+          git add -A -- . ':!codigo-fonte' ':!.github' ':!README.md'
+          if git diff --cached --quiet; then
+            echo "No generated files changed."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Build site from React source"
+            git push
+          fi
