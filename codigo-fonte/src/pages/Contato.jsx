@@ -2,7 +2,6 @@ import Hero from '../components/Hero.jsx';
 import Section from '../components/Section.jsx';
 import Grid from '../components/Grid.jsx';
 import IconCard from '../components/IconCard.jsx';
-import CtaBand from '../components/CtaBand.jsx';
 import Button from '../components/Button.jsx';
 import Reveal from '../components/Reveal.jsx';
 import Icon from '../components/Icon.jsx';
@@ -47,7 +46,6 @@ export default function Contato() {
         </div>
       </section>
 
-      <CtaBand title={<>Pronto para dar o próximo passo?<br />Solicite uma proposta com a <span className="destaque">NEODO.</span></>} href="#formulario" />
     </>
   );
 }
