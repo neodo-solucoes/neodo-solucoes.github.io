@@ -2,13 +2,22 @@ import Hero from '../components/Hero.jsx';
 import Section from '../components/Section.jsx';
 import Grid from '../components/Grid.jsx';
 import PhotoCard from '../components/PhotoCard.jsx';
-import IconCard from '../components/IconCard.jsx';
+import Carrossel from '../components/Carrossel.jsx';
 import Steps from '../components/Steps.jsx';
 import CtaBand from '../components/CtaBand.jsx';
 import Button from '../components/Button.jsx';
 import { img } from '../config/imagens.js';
 import { segmentos } from './_shared.js';
 import { competencias, servicos } from './_servicos.js';
+
+// Foto de fundo de cada área no carrossel.
+const fotosAreas = {
+  'Engenharia': img.heroSobre,
+  'Automação industrial': img.heroIndustria,
+  'Segurança e adequação': img.exPaineis,
+  'Automação para negócios': img.heroNegocios,
+  'Automação residencial': img.heroResidencial,
+};
 
 export default function Home() {
   return (
@@ -25,7 +34,7 @@ export default function Home() {
       </Section>
 
       <Section id="competencias" title="Áreas de atuação" description="Engenharia e tecnologia integradas para desenvolver soluções eficientes, seguras e inteligentes.">
-        <Grid className="grade--areas" min={320} gap={18}>{competencias.map(([icon, title, text], i) => <IconCard key={title} index={i} icon={icon} title={title} text={text} servicos={servicos[title]} />)}</Grid>
+        <Carrossel itens={competencias.map(([, title, text]) => ({ title, text, image: fotosAreas[title], servicos: servicos[title] }))} />
       </Section>
 
       <Section id="como-trabalhamos" title="Como trabalhamos" description="Um processo estruturado, do entendimento da demanda ao suporte contínuo, com foco em resultado para o seu negócio.">
