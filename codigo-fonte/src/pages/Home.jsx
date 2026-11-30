@@ -21,8 +21,8 @@ export default function Home() {
   return (
     <>
       <Hero image={img.heroHome}
-        title={<>Engenharia que conecta o mundo <span className="destaque">físico ao digital.</span></>}
-        text="Elétrica, eletrônica, automação, software e inteligência artificial para transformar operações, equipamentos e negócios.">
+        title={<>Soluções inteligentes <span className="destaque">para cada necessidade.</span></>}
+        text="Engenharia e tecnologia integradas para transformar desafios em soluções eficientes, conectadas e seguras.">
         <Button to="/solucoes">Conheça nossas soluções</Button>
         <Button to="/contato" variant="contorno">Falar com a NEODO</Button>
       </Hero>
