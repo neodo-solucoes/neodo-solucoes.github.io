@@ -32,7 +32,7 @@ export default function Home() {
       </Section>
 
       <Section id="competencias" title="Áreas de atuação" description="Engenharia e tecnologia integradas para desenvolver soluções eficientes, seguras e inteligentes.">
-        <Grid min={320} gap={18}>{competencias.map(([icon, title, text], i) => <IconCard key={title} index={i} icon={icon} title={title} text={text} to="/solucoes" />)}</Grid>
+        <Grid className="grade--areas" min={320} gap={18}>{competencias.map(([icon, title, text], i) => <IconCard key={title} index={i} icon={icon} title={title} text={text} to="/solucoes" />)}</Grid>
       </Section>
 
       <Section id="aplicacoes" title="Aplicações" description="Tecnologia na prática, aplicada à operação, à modernização de equipamentos e ao uso inteligente de dados.">
