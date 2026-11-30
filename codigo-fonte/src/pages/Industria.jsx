@@ -36,10 +36,10 @@ export default function Industria() {
         <Button to="/contato">Solicitar proposta</Button>
         <Button href="#solucoes" variant="contorno">Ver soluções industriais</Button>
       </Hero>
-      <Section id="solucoes" title="Principais soluções" description="Tecnologia e engenharia para modernizar a sua planta, automatizar processos, conectar equipamentos e elevar a performance industrial.">
+      <Section id="solucoes" title="Principais soluções">
         <Grid>{solucoes.map(([image, icon, title, text], i) => <PhotoCard key={title} index={i} image={image} icon={icon} title={title} text={text} to="/contato" />)}</Grid>
       </Section>
-      <Section id="aplicacoes" title="Aplicações" description="Soluções que geram resultado em diferentes contextos da indústria.">
+      <Section id="aplicacoes" title="Aplicações">
         <Grid>{aplicacoes.map(([image, title, text], i) => <PhotoCard key={title} index={i} image={image} title={title} text={text} to="/contato" />)}</Grid>
       </Section>
       <Section id="valor" title="Como geramos valor" description="Tecnologia, dados e engenharia aplicados para tornar a sua indústria mais produtiva, segura e competitiva.">

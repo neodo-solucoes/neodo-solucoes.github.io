@@ -22,10 +22,10 @@ export default function Sobre() {
         <Button href="/#competencias">Conheça nossas soluções</Button>
         <Button to="/contato" variant="contorno">Entrar em contato</Button>
       </Hero>
-      <Section id="diferenciais" title="Diferenciais" description="O que nos torna um parceiro estratégico em engenharia e tecnologia.">
+      <Section id="diferenciais" title="Diferenciais">
         <Grid min={250} gap={18}>{diferenciais.map(([icon, title, text, foto], i) => <PhotoCard key={title} index={i} icon={icon} title={title} text={text} image={img[foto]} />)}</Grid>
       </Section>
-      <Section id="perguntas" title="Perguntas frequentes" description="Tire suas principais dúvidas sobre a NEODO, nossa atuação e forma de trabalho.">
+      <Section id="perguntas" title="Perguntas frequentes">
         <Faq items={[
           ['O que a NEODO faz?', 'Desenvolvemos soluções de engenharia e tecnologia que unem elétrica, eletrônica, automação, software e inteligência artificial, do diagnóstico ao suporte depois da entrega.'],
           ['Em quais setores a NEODO atua?', 'Indústria, residências e negócios, como escritórios, comércios e serviços.'],
