@@ -34,8 +34,8 @@ export default function Solucoes() {
       <Section id="entregas" title="O que entregamos" description="Um ciclo completo de soluções, do projeto ao suporte contínuo, com foco em resultado, confiabilidade e evolução do seu negócio.">
         <Steps items={[
           { icon: 'search', title: 'Projeto', text: 'Levantamento de requisitos, engenharia e definição da solução ideal.' },
-          { icon: 'layers', title: 'Implementação', text: 'Instalação, configuração e comissionamento com alto padrão técnico.' },
-          { icon: 'gear', title: 'Integração', text: 'Conexão entre sistemas, equipamentos e plataformas, com operação unificada.' },
+          { icon: 'gear', title: 'Desenvolvimento', text: 'Desenvolvimento de hardware, firmware, software e painéis, com testes antes da entrega.' },
+          { icon: 'layers', title: 'Implementação', text: 'Instalação, configuração, integração com sistemas e equipamentos, e comissionamento.' },
           { icon: 'headset', title: 'Suporte', text: 'Acompanhamento, manutenção e evolução contínua da solução.' },
         ]} />
       </Section>
