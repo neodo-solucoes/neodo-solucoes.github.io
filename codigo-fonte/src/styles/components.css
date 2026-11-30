@@ -288,24 +288,90 @@ a.card:hover .card__seta { transform: translateX(5px); }
 @keyframes abrir-janela { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
 
 
-/* ---------- Grade equilibrada para as cinco áreas de atuação ---------- */
+
+/* ---------- Grade refinada para as cinco áreas de atuação ---------- */
 .grade--areas {
   grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  align-items: stretch;
 }
+
 .grade--areas > * { grid-column: span 2; }
 .grade--areas > :nth-child(4) { grid-column: 2 / span 2; }
 .grade--areas > :nth-child(5) { grid-column: 4 / span 2; }
 
+.grade--areas > .reveal {
+  display: flex;
+  min-width: 0;
+}
+
+.grade--areas > .reveal > .card {
+  display: flex;
+  flex: 1 1 auto;
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.grade--areas .card-icone__corpo {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.grade--areas .card__linha {
+  min-height: 44px;
+  align-items: flex-start;
+}
+
+.grade--areas .card__titulo {
+  line-height: 1.3;
+}
+
+.grade--areas .card__texto {
+  margin-top: 4px;
+  line-height: 1.5;
+}
+
 @media (max-width: 1020px) {
-  .grade--areas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .grade--areas > * { grid-column: auto; }
+  .grade--areas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grade--areas > * {
+    grid-column: auto;
+  }
+
+  .grade--areas > :nth-child(4),
+  .grade--areas > :nth-child(5) {
+    grid-column: auto;
+  }
+
   .grade--areas > :nth-child(5) {
     grid-column: 1 / -1;
     width: calc(50% - 9px);
     justify-self: center;
   }
 }
+
 @media (max-width: 700px) {
-  .grade--areas { grid-template-columns: 1fr; }
-  .grade--areas > :nth-child(5) { grid-column: auto; width: 100%; }
+  .grade--areas {
+    grid-template-columns: 1fr;
+  }
+
+  .grade--areas > * {
+    grid-column: auto;
+    width: 100%;
+  }
+
+  .grade--areas > :nth-child(5) {
+    grid-column: auto;
+    width: 100%;
+  }
+
+  .grade--areas .card__linha {
+    min-height: 0;
+  }
 }
