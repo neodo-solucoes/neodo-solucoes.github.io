@@ -26,7 +26,7 @@ export default function Solucoes() {
         <Button to="/contato" variant="contorno">Falar com a NEODO</Button>
       </Hero>
       <Section id="competencias" title="Áreas de atuação" description="Engenharia e tecnologia integradas para desenvolver soluções eficientes, seguras e inteligentes.">
-        <Grid min={320} gap={18}>{competencias.map(([icon, title, text], i) => <IconCard key={title} index={i} icon={icon} title={title} text={text} servicos={servicos[title]} />)}</Grid>
+        <Grid className="grade--areas" min={320} gap={18}>{competencias.map(([icon, title, text], i) => <IconCard key={title} index={i} icon={icon} title={title} text={text} servicos={servicos[title]} />)}</Grid>
       </Section>
       <Section id="segmentos" title="Soluções por segmento" description="Aplicamos tecnologia e engenharia em diferentes contextos, com soluções sob medida para cada necessidade.">
         <Grid>{segmentos.map((s, i) => <PhotoCard key={s.title} index={i} {...s} />)}</Grid>
