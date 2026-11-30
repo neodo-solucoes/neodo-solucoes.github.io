@@ -14,7 +14,7 @@ import { competencias, servicos } from './_servicos.js';
 const fotosAreas = {
   'Engenharia': img.heroSobre,
   'Automação industrial': img.areaIndustrial,
-  'Segurança e adequação': img.exPaineis,
+  'Segurança e adequação': img.areaSeguranca,
   'Automação para negócios': img.areaNegocios,
   'Automação residencial': img.areaResidencial,
 };
