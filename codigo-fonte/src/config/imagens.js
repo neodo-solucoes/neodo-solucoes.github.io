@@ -26,6 +26,7 @@ import indAtivos from '../assets/img/ind-ativos.jpg';
 import indAnalise from '../assets/img/ind-analise.jpg';
 import sobreBancada from '../assets/img/sobre-bancada.jpg';
 import contatoNotebook from '../assets/img/contato-notebook.jpg';
+import areaResidencial from '../assets/img/area-residencial.jpg';
 
 export const logos = {
   normal: logo,          // usada no cabeçalho (fundo branco)
@@ -55,5 +56,6 @@ export const img = {
   indAtivos: { src: indAtivos, alt: 'Motor elétrico com sensor de monitoramento' },
   indAnalise: { src: indAnalise, alt: 'Técnico acompanhando indicadores de eficiência em monitor' },
   sobreBancada: { src: sobreBancada, alt: 'Bancada de eletrônica com osciloscópio, placa em desenvolvimento e notebook' },
+  areaResidencial: { src: areaResidencial, alt: 'Sala de estar moderna à noite com painel de automação residencial na parede e celular controlando luzes, clima, segurança e câmeras', posicao: 'center' },
   contatoNotebook: { src: contatoNotebook, alt: 'Notebook com painel de indicadores em ambiente industrial' },
 };

@@ -16,7 +16,7 @@ const fotosAreas = {
   'Automação industrial': img.heroIndustria,
   'Segurança e adequação': img.exPaineis,
   'Automação para negócios': img.heroNegocios,
-  'Automação residencial': img.heroResidencial,
+  'Automação residencial': img.areaResidencial,
 };
 
 export default function Home() {
