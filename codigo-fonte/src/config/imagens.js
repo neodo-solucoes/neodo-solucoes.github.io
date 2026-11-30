@@ -30,6 +30,7 @@ import areaResidencial from '../assets/img/area-residencial.jpg';
 import areaIndustrial from '../assets/img/area-industrial.jpg';
 import areaNegocios from '../assets/img/area-negocios.jpg';
 import areaSeguranca from '../assets/img/area-seguranca.jpg';
+import areaEngenharia from '../assets/img/area-engenharia.jpg';
 
 export const logos = {
   normal: logo,          // usada no cabeçalho (fundo branco)
@@ -61,6 +62,7 @@ export const img = {
   sobreBancada: { src: sobreBancada, alt: 'Bancada de eletrônica com osciloscópio, placa em desenvolvimento e notebook' },
   areaIndustrial: { src: areaIndustrial, alt: 'Linha de produção automatizada com braço robótico, esteiras de roletes e painéis de controle em fábrica moderna', posicao: 'center' },
   areaNegocios: { src: areaNegocios, alt: 'Profissional em escritório moderno analisando fluxos de automação de processos em dois monitores', posicao: 'center' },
+  areaEngenharia: { src: areaEngenharia, alt: 'Engenheiro da NEODO com capacete e tablet ao lado de um quadro elétrico, com monitor mostrando projeto 3D de instalações e plantas sobre a mesa', posicao: 'center' },
   areaSeguranca: { src: areaSeguranca, alt: 'Equipe da NEODO com capacetes, óculos e uniformes de segurança do trabalho analisando um tablet no chão de fábrica', posicao: 'center' },
   areaResidencial: { src: areaResidencial, alt: 'Sala de estar moderna à noite com painel de automação residencial na parede e celular controlando luzes, clima, segurança e câmeras', posicao: 'center' },
   contatoNotebook: { src: contatoNotebook, alt: 'Notebook com painel de indicadores em ambiente industrial' },
