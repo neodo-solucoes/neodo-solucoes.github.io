@@ -4,7 +4,6 @@ import Grid from '../components/Grid.jsx';
 import PhotoCard from '../components/PhotoCard.jsx';
 import IconCard from '../components/IconCard.jsx';
 import Steps from '../components/Steps.jsx';
-import Faq from '../components/Faq.jsx';
 import CtaBand from '../components/CtaBand.jsx';
 import Button from '../components/Button.jsx';
 import { img } from '../config/imagens.js';
@@ -29,7 +28,6 @@ export default function Home() {
         <Grid className="grade--areas" min={320} gap={18}>{competencias.map(([icon, title, text], i) => <IconCard key={title} index={i} icon={icon} title={title} text={text} servicos={servicos[title]} />)}</Grid>
       </Section>
 
-
       <Section id="como-trabalhamos" title="Como trabalhamos" description="Um processo estruturado, do entendimento da demanda ao suporte contínuo, com foco em resultado para o seu negócio.">
         <Steps items={[
           { icon: 'search', title: 'Diagnóstico', text: 'Entendemos sua demanda, processos e objetivos.' },
@@ -37,15 +35,6 @@ export default function Home() {
           { icon: 'cpu', title: 'Desenvolvimento', text: 'Desenvolvemos hardware, firmware, software e painéis, com testes antes da entrega.' },
           { icon: 'gear', title: 'Implementação', text: 'Instalamos, configuramos, integramos e comissionamos a solução.' },
           { icon: 'headset', title: 'Suporte', text: 'Acompanhamos, mantemos e evoluímos a solução.' },
-        ]} />
-      </Section>
-
-      <Section id="perguntas" title="Perguntas frequentes" description="Tire suas principais dúvidas sobre as soluções, projetos e serviços da NEODO.">
-        <Faq items={[
-          ['A NEODO atua apenas em projetos industriais?', 'Não. Atuamos na indústria, em negócios e em residências, com serviços de engenharia eletrotécnica, automação industrial, segurança e adequação, automação para negócios e automação residencial.'],
-          ['Vocês desenvolvem soluções personalizadas?', 'Sim. Cada projeto começa pelo entendimento do problema e é desenhado para a realidade do cliente, em vez de adaptar a operação a um produto pronto.'],
-          ['Como é o processo de implementação de um projeto?', 'Começamos com um diagnóstico, definimos o projeto com escopo e prazos, executamos a implantação com testes e acompanhamos a operação depois da entrega.'],
-          ['A NEODO também oferece suporte e manutenção?', 'Sim. Depois da implantação, acompanhamos a solução, fazemos a manutenção e evoluímos o sistema conforme surgem novas necessidades.'],
         ]} />
       </Section>
 
