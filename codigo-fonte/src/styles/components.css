@@ -194,9 +194,9 @@ a.card:hover .card__seta { transform: translateX(5px); }
 /* ---------- Faixa de chamada (CTA) ---------- */
 .cta { margin-top: 80px; padding: 0 32px; position: relative; overflow: hidden;
   background:
-    radial-gradient(ellipse 70% 110% at 0% 0%, rgba(46, 120, 215, .62) 0%, rgba(22, 78, 155, .32) 40%, transparent 75%),
-    linear-gradient(180deg, #0B264B 0%, #081D3B 55%, var(--cor-marinho-escuro) 100%); }
-.cta__caixa { max-width: calc(var(--largura-max) - 64px); margin: 0 auto; position: relative; z-index: 1; border-bottom: 1px solid rgba(255, 255, 255, .1); }
+    radial-gradient(ellipse 75% 120% at 0% 0%, rgba(60, 140, 235, .8) 0%, rgba(30, 95, 180, .45) 35%, transparent 72%),
+    linear-gradient(180deg, #0E3366 0%, #0A2448 50%, var(--cor-marinho-escuro) 100%); }
+.cta__caixa { max-width: calc(var(--largura-max) - 64px); margin: 0 auto; position: relative; z-index: 1; }
 .cta__conteudo { position: relative; padding: 96px 0 88px; }
 main:has(> .cta:last-child) + .rodape { margin-top: 0; }
 .cta h2 { color: #fff; font-weight: 800; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; letter-spacing: -0.02em; max-width: 620px; }
@@ -211,7 +211,7 @@ main:has(> .cta:last-child) + .rodape { margin-top: 0; }
 .onda polyline { fill: none; stroke: var(--cor-onda); stroke-width: 2.4; stroke-linecap: round; stroke-dasharray: 0 7; animation: fluir 2.4s linear infinite; }
 
 /* ---------- Rodapé ---------- */
-.rodape { background: var(--cor-marinho-escuro); margin-top: 80px; color: var(--cor-rodape-texto); }
+.rodape { background: radial-gradient(ellipse 70% 120% at 100% 100%, rgba(60, 140, 235, .5) 0%, rgba(30, 95, 180, .25) 40%, transparent 75%), linear-gradient(180deg, var(--cor-marinho-escuro) 0%, #0A2448 100%); margin-top: 80px; color: var(--cor-rodape-texto); }
 .rodape__inner { padding-top: 56px; padding-bottom: 28px; }
 .rodape__colunas { display: flex; flex-wrap: wrap; gap: 36px 40px; }
 .rodape__marca { flex: 2 1 260px; min-width: 0; }

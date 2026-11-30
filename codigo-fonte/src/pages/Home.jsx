@@ -33,7 +33,7 @@ export default function Home() {
         <Grid>{segmentos.map((s, i) => <PhotoCard key={s.title} index={i} {...s} />)}</Grid>
       </Section>
 
-      <Carrossel id="competencias" title="Áreas de atuação" description="Engenharia e tecnologia integradas para desenvolver soluções eficientes, seguras e inteligentes."
+      <Carrossel id="competencias" title="Áreas de atuação"
         itens={competencias.map(([, title, text]) => ({ title, text, image: fotosAreas[title], servicos: servicos[title] }))} />
 
       <Section id="como-trabalhamos" title="Como trabalhamos" description="Um processo estruturado, do entendimento da demanda ao suporte contínuo, com foco em resultado para o seu negócio.">
