@@ -25,7 +25,6 @@ import indIntegracao from '../assets/img/ind-integracao.jpg';
 import indLinha from '../assets/img/ind-linha.jpg';
 import indAtivos from '../assets/img/ind-ativos.jpg';
 import indAnalise from '../assets/img/ind-analise.jpg';
-import sobreBancada from '../assets/img/sobre-bancada.jpg';
 import contatoNotebook from '../assets/img/contato-notebook.jpg';
 import areaResidencial from '../assets/img/area-residencial.jpg';
 import areaIndustrial from '../assets/img/area-industrial.jpg';
@@ -60,7 +59,6 @@ export const img = {
   indLinha: { src: indLinha, alt: 'Esteira de produção com câmera de inspeção' },
   indAtivos: { src: indAtivos, alt: 'Motor elétrico com sensor de monitoramento' },
   indAnalise: { src: indAnalise, alt: 'Técnico acompanhando indicadores de eficiência em monitor' },
-  sobreBancada: { src: sobreBancada, alt: 'Bancada de eletrônica com osciloscópio, placa em desenvolvimento e notebook' },
   areaIndustrial: { src: areaIndustrial, alt: 'Linha de produção automatizada com braço robótico, esteiras de roletes e painéis de controle em fábrica moderna', posicao: 'center' },
   areaNegocios: { src: areaNegocios, alt: 'Profissional em escritório moderno analisando fluxos de automação de processos em dois monitores', posicao: 'center' },
   areaSeguranca: { src: areaSeguranca, alt: 'Equipe da NEODO com capacetes, óculos e uniformes de segurança do trabalho analisando um tablet no chão de fábrica', posicao: 'center' },

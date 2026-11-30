@@ -6,7 +6,6 @@ import IconCard from '../components/IconCard.jsx';
 import Faq from '../components/Faq.jsx';
 import CtaBand from '../components/CtaBand.jsx';
 import Button from '../components/Button.jsx';
-import Reveal from '../components/Reveal.jsx';
 import { img } from '../config/imagens.js';
 import { segmentos } from './_shared.js';
 
@@ -21,21 +20,11 @@ export default function Sobre() {
   return (
     <>
       <Hero image={img.heroSobre}
-        title={<>Engenharia e tecnologia para <span className="destaque">resolver problemas reais.</span></>}
-        text="A NEODO integra competências de elétrica, eletrônica, automação, software e inteligência artificial em uma abordagem única.">
+        title="Quem somos"
+        text="A NEODO Soluções Inteligentes é uma empresa de engenharia e tecnologia focada em transformar desafios complexos em soluções concretas.">
         <Button href="/#competencias">Conheça nossas soluções</Button>
         <Button to="/contato" variant="contorno">Entrar em contato</Button>
       </Hero>
-      <Section id="quem-somos" title="Quem somos">
-        <Reveal className="quem">
-          <p className="quem__lead">A NEODO Soluções Inteligentes é uma empresa de engenharia e tecnologia focada em transformar desafios complexos em soluções concretas.</p>
-          <div className="quem__texto">
-            <p>Atuamos de forma integrada em elétrica, eletrônica, automação, software e inteligência artificial, combinando conhecimento técnico, experiência prática e inovação para aumentar a eficiência, a segurança e a inteligência de operações, infraestruturas e ambientes.</p>
-            <p>Mais do que entregar projetos, construímos parcerias de longo prazo, com foco em gerar valor real, confiabilidade e evolução contínua para nossos clientes.</p>
-          </div>
-          <div className="quem__img-wrap"><img className="quem__img" src={img.sobreBancada.src} alt={img.sobreBancada.alt} loading="lazy" /></div>
-        </Reveal>
-      </Section>
       <Section id="diferenciais" title="Diferenciais" description="O que nos torna um parceiro estratégico em engenharia e tecnologia.">
         <Grid min={250} gap={18}>{diferenciais.map(([icon, title, text], i) => <IconCard key={title} index={i} icon={icon} title={title} text={text} />)}</Grid>
       </Section>
