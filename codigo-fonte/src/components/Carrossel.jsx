@@ -2,44 +2,61 @@ import { useRef, useState } from 'react';
 import Icon from './Icon.jsx';
 import Button from './Button.jsx';
 
-// Carrossel das áreas de atuação. A área em destaque ocupa o fundo; as próximas aparecem
-// como miniaturas à direita. "Ver serviços" abre a lista de serviços da área em destaque.
-// itens: [{ title, text, image: { src, alt }, servicos: [] }]
-export default function Carrossel({ itens }) {
-  // A ordem gira como no modelo original: o item na posição 2 é o que está em destaque.
-  const [ordem, setOrdem] = useState(() => {
-    const idx = itens.map((_, i) => i);
-    return [idx[idx.length - 1], ...idx.slice(0, -1)];
-  });
+// Seção em carrossel, de ponta a ponta como a capa do site. A foto da área em destaque
+// cobre a seção inteira; à direita, duas miniaturas: a área que está em destaque e a próxima.
+// itens: [{ title, text, image: { src, alt, posicao }, servicos: [] }]
+export default function Carrossel({ id, title, description, itens }) {
+  const [atual, setAtual] = useState(0);
   const janela = useRef(null);
-  const ativo = itens[ordem[1]];
+  const total = itens.length;
+  const ativo = itens[atual];
+  const seguinte = (atual + 1) % total;
 
-  const proximo = () => setOrdem((o) => [...o.slice(1), o[0]]);
-  const anterior = () => setOrdem((o) => [o[o.length - 1], ...o.slice(0, -1)]);
+  const proximo = () => setAtual((a) => (a + 1) % total);
+  const anterior = () => setAtual((a) => (a - 1 + total) % total);
 
   return (
-    <div className="carrossel" role="region" aria-roledescription="carrossel" aria-label="Áreas de atuação">
-      <div className="carrossel__trilho">
-        {ordem.map((i, pos) => {
-          const item = itens[i];
-          return (
-            <div key={item.title} className="carrossel__item" style={{ backgroundImage: `url(${item.image.src})` }}
-              role={pos === 1 ? 'group' : undefined} aria-hidden={pos === 1 ? undefined : true}
-              aria-label={pos === 1 ? `${item.title}, ${i + 1} de ${itens.length}` : undefined}>
-              <div className="carrossel__conteudo">
-                <h3 className="carrossel__nome">{item.title}</h3>
-                <p className="carrossel__texto">{item.text}</p>
-                <Button type="button" className="carrossel__botao" onClick={() => janela.current?.showModal()} tabIndex={pos === 1 ? 0 : -1}>Ver serviços</Button>
-              </div>
-              {pos > 1 && <span className="carrossel__rotulo">{item.title}</span>}
-            </div>
-          );
-        })}
+    <section className="carrossel" id={id} aria-labelledby={`${id}-titulo`} aria-roledescription="carrossel">
+      <div className="carrossel__fundos" aria-hidden="true">
+        {itens.map((item, i) => (
+          <div key={item.title} className={`carrossel__fundo ${i === atual ? 'carrossel__fundo--ativo' : ''}`}
+            style={{ backgroundImage: `url(${item.image.src})`, backgroundPosition: item.image.posicao || 'center' }} />
+        ))}
       </div>
 
-      <div className="carrossel__controles">
-        <button type="button" className="carrossel__seta carrossel__seta--anterior" onClick={anterior} aria-label="Área anterior"><Icon name="arrow" size={20} strokeWidth={2.2} /></button>
-        <button type="button" className="carrossel__seta" onClick={proximo} aria-label="Próxima área"><Icon name="arrow" size={20} strokeWidth={2.2} /></button>
+      <div className="container carrossel__container">
+        <div className="secao__topo carrossel__topo">
+          <div>
+            <div className="barra" />
+            <h2 id={`${id}-titulo`} className="secao__titulo">{title}</h2>
+          </div>
+          {description && <p className="secao__descricao">{description}</p>}
+        </div>
+
+        <div className="carrossel__palco">
+          <div className="carrossel__conteudo" key={ativo.title} aria-live="polite">
+            <h3 className="carrossel__nome">{ativo.title}</h3>
+            <p className="carrossel__texto">{ativo.text}</p>
+            <Button type="button" className="carrossel__botao" onClick={() => janela.current?.showModal()}>Ver serviços</Button>
+          </div>
+
+          <div className="carrossel__miniaturas" key={`m-${atual}`}>
+            {[atual, seguinte].map((i, pos) => (
+              <button key={itens[i].title} type="button" className={`carrossel__mini ${pos === 0 ? 'carrossel__mini--ativa' : ''}`}
+                style={{ backgroundImage: `url(${itens[i].image.src})`, backgroundPosition: itens[i].image.posicao || 'center' }}
+                onClick={pos === 0 ? undefined : proximo} aria-current={pos === 0 ? 'true' : undefined}
+                aria-label={pos === 0 ? `${itens[i].title} (em destaque)` : `Ver ${itens[i].title}`}>
+                <span className="carrossel__rotulo">{itens[i].title}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="carrossel__controles">
+          <button type="button" className="carrossel__seta carrossel__seta--anterior" onClick={anterior} aria-label="Área anterior"><Icon name="arrow" size={20} strokeWidth={2.2} /></button>
+          <button type="button" className="carrossel__seta" onClick={proximo} aria-label="Próxima área"><Icon name="arrow" size={20} strokeWidth={2.2} /></button>
+          <span className="carrossel__contador">{atual + 1} / {total}</span>
+        </div>
       </div>
 
       <dialog ref={janela} className="servicos" aria-label={`Serviços de ${ativo.title}`}
@@ -55,6 +72,6 @@ export default function Carrossel({ itens }) {
           <div className="servicos__acoes"><Button to="/contato">Solicitar proposta</Button></div>
         </div>
       </dialog>
-    </div>
+    </section>
   );
 }
