@@ -2,18 +2,15 @@ import Hero from '../components/Hero.jsx';
 import Section from '../components/Section.jsx';
 import Grid from '../components/Grid.jsx';
 import PhotoCard from '../components/PhotoCard.jsx';
-import IconCard from '../components/IconCard.jsx';
 import Faq from '../components/Faq.jsx';
-import CtaBand from '../components/CtaBand.jsx';
 import Button from '../components/Button.jsx';
 import { img } from '../config/imagens.js';
-import { segmentos } from './_shared.js';
 
 const diferenciais = [
-  ['network', 'Visão integrada', 'Atuação multidisciplinar, da infraestrutura ao software e à inteligência artificial.'],
-  ['sliders', 'Solução sob medida', 'Projetos personalizados, alinhados aos objetivos e à realidade de cada cliente.'],
-  ['cpu', 'Tecnologia atual', 'Uso de tecnologias consolidadas e emergentes, com foco em confiabilidade e escalabilidade.'],
-  ['chartup', 'Foco em resultado', 'Soluções que aumentam a eficiência, a segurança, a produtividade e o valor do negócio.'],
+  ['network', 'Visão integrada', 'Atuação multidisciplinar, da infraestrutura ao software e à inteligência artificial.', 'difVisao'],
+  ['sliders', 'Solução sob medida', 'Projetos personalizados, alinhados aos objetivos e à realidade de cada cliente.', 'difSobMedida'],
+  ['cpu', 'Tecnologia atual', 'Uso de tecnologias consolidadas e emergentes, com foco em confiabilidade e escalabilidade.', 'difTecnologia'],
+  ['chartup', 'Foco em resultado', 'Soluções que aumentam a eficiência, a segurança, a produtividade e o valor do negócio.', 'difResultado'],
 ];
 
 export default function Sobre() {
@@ -26,10 +23,7 @@ export default function Sobre() {
         <Button to="/contato" variant="contorno">Entrar em contato</Button>
       </Hero>
       <Section id="diferenciais" title="Diferenciais" description="O que nos torna um parceiro estratégico em engenharia e tecnologia.">
-        <Grid min={250} gap={18}>{diferenciais.map(([icon, title, text], i) => <IconCard key={title} index={i} icon={icon} title={title} text={text} />)}</Grid>
-      </Section>
-      <Section id="areas" title="Áreas de atuação" description="Soluções de engenharia e tecnologia que geram eficiência, segurança e valor em diferentes contextos.">
-        <Grid>{segmentos.map((s, i) => <PhotoCard key={s.title} index={i} {...s} />)}</Grid>
+        <Grid min={250} gap={18}>{diferenciais.map(([icon, title, text, foto], i) => <PhotoCard key={title} index={i} icon={icon} title={title} text={text} image={img[foto]} />)}</Grid>
       </Section>
       <Section id="perguntas" title="Perguntas frequentes" description="Tire suas principais dúvidas sobre a NEODO, nossa atuação e forma de trabalho.">
         <Faq items={[
@@ -40,7 +34,6 @@ export default function Sobre() {
           ['A NEODO oferece suporte após a implantação?', 'Sim. Acompanhamos a solução, fazemos a manutenção e a evoluímos conforme novas necessidades.'],
         ]} />
       </Section>
-      <CtaBand title={<>Traga seu desafio.<br />A <span className="destaque">NEODO</span> transforma em solução.</>} label="Entrar em contato" />
     </>
   );
 }

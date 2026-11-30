@@ -63,5 +63,11 @@ export const img = {
   areaNegocios: { src: areaNegocios, alt: 'Profissional em escritório moderno analisando fluxos de automação de processos em dois monitores', posicao: 'center' },
   areaSeguranca: { src: areaSeguranca, alt: 'Equipe da NEODO com capacetes, óculos e uniformes de segurança do trabalho analisando um tablet no chão de fábrica', posicao: 'center' },
   areaResidencial: { src: areaResidencial, alt: 'Sala de estar moderna à noite com painel de automação residencial na parede e celular controlando luzes, clima, segurança e câmeras', posicao: 'center' },
+  // Diferenciais da página Sobre: deixe src: null até ter a foto (o card mostra um espaço reservado).
+  // Para colocar a foto: importe o arquivo no topo e troque null pelo nome do import.
+  difVisao: { src: null, alt: '' },
+  difSobMedida: { src: null, alt: '' },
+  difTecnologia: { src: null, alt: '' },
+  difResultado: { src: null, alt: '' },
   contatoNotebook: { src: contatoNotebook, alt: 'Notebook com painel de indicadores em ambiente industrial' },
 };
