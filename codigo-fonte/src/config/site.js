@@ -16,7 +16,6 @@ export const site = {
 
 // Menu principal.
 export const menu = [
-  { label: 'Soluções', to: '/solucoes' },
   { label: 'Indústria', to: '/industria' },
   { label: 'Negócios', to: '/negocios' },
   { label: 'Residencial', to: '/residencial' },
