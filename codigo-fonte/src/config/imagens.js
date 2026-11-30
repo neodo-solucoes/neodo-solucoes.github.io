@@ -27,6 +27,8 @@ import indAnalise from '../assets/img/ind-analise.jpg';
 import sobreBancada from '../assets/img/sobre-bancada.jpg';
 import contatoNotebook from '../assets/img/contato-notebook.jpg';
 import areaResidencial from '../assets/img/area-residencial.jpg';
+import areaIndustrial from '../assets/img/area-industrial.jpg';
+import areaNegocios from '../assets/img/area-negocios.jpg';
 
 export const logos = {
   normal: logo,          // usada no cabeçalho (fundo branco)
@@ -56,6 +58,8 @@ export const img = {
   indAtivos: { src: indAtivos, alt: 'Motor elétrico com sensor de monitoramento' },
   indAnalise: { src: indAnalise, alt: 'Técnico acompanhando indicadores de eficiência em monitor' },
   sobreBancada: { src: sobreBancada, alt: 'Bancada de eletrônica com osciloscópio, placa em desenvolvimento e notebook' },
+  areaIndustrial: { src: areaIndustrial, alt: 'Linha de produção automatizada com braço robótico, esteiras de roletes e painéis de controle em fábrica moderna', posicao: 'center' },
+  areaNegocios: { src: areaNegocios, alt: 'Profissional em escritório moderno analisando fluxos de automação de processos em dois monitores', posicao: 'center' },
   areaResidencial: { src: areaResidencial, alt: 'Sala de estar moderna à noite com painel de automação residencial na parede e celular controlando luzes, clima, segurança e câmeras', posicao: 'center' },
   contatoNotebook: { src: contatoNotebook, alt: 'Notebook com painel de indicadores em ambiente industrial' },
 };

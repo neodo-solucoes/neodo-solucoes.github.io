@@ -13,9 +13,9 @@ import { competencias, servicos } from './_servicos.js';
 // Foto de fundo de cada área no carrossel.
 const fotosAreas = {
   'Engenharia': img.heroSobre,
-  'Automação industrial': img.heroIndustria,
+  'Automação industrial': img.areaIndustrial,
   'Segurança e adequação': img.exPaineis,
-  'Automação para negócios': img.heroNegocios,
+  'Automação para negócios': img.areaNegocios,
   'Automação residencial': img.areaResidencial,
 };
 
