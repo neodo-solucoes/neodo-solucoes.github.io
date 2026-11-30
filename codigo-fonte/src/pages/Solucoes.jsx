@@ -21,11 +21,11 @@ export default function Solucoes() {
     <>
       <Hero image={img.heroSolucoes}
         title={<>Soluções integradas de engenharia e <span className="destaque">tecnologia.</span></>}
-        text="Projetamos e conectamos elétrica, eletrônica, automação, software e inteligência artificial para resolver desafios reais.">
+        text="Integramos engenharia eletrotécnica e automação para desenvolver sistemas de controle, supervisão e monitoramento, além de soluções para negócios e residências.">
         <Button to="/contato">Solicitar proposta</Button>
         <Button to="/contato" variant="contorno">Falar com a NEODO</Button>
       </Hero>
-      <Section id="competencias" title="Nossas competências" description="Áreas que se conectam para criar soluções completas, eficientes, seguras e inteligentes.">
+      <Section id="competencias" title="Áreas de atuação" description="Engenharia e tecnologia integradas para desenvolver soluções eficientes, seguras e inteligentes.">
         <Grid min={320} gap={18}>{competencias.map(([icon, title, text], i) => <IconCard key={title} index={i} icon={icon} title={title} text={text} servicos={servicos[title]} />)}</Grid>
       </Section>
       <Section id="segmentos" title="Soluções por segmento" description="Aplicamos tecnologia e engenharia em diferentes contextos, com soluções sob medida para cada necessidade.">
