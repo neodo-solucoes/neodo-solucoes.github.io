@@ -9,8 +9,6 @@ import Icon from '../components/Icon.jsx';
 import ContactForm from '../components/ContactForm.jsx';
 import { img } from '../config/imagens.js';
 import { site } from '../config/site.js';
-import { competencias } from './_servicos.js';
-
 
 export default function Contato() {
   return (
@@ -48,10 +46,6 @@ export default function Contato() {
           </Reveal>
         </div>
       </section>
-
-      <Section id="areas" title="Áreas de interesse" description="Selecione no formulário o tema relacionado à sua demanda. Outros detalhes podem ir no campo de descrição.">
-        <Grid className="grade--areas" min={320} gap={18}>{competencias.map(([icon, title, text], i) => <IconCard key={title} index={i} icon={icon} title={title} text={text} />)}</Grid>
-      </Section>
 
       <CtaBand title={<>Pronto para dar o próximo passo?<br />Solicite uma proposta com a <span className="destaque">NEODO.</span></>} href="#formulario" />
     </>
