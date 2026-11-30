@@ -4,7 +4,7 @@ import Icon from './Icon.jsx';
 import { site } from '../config/site.js';
 
 const colunas = [
-  { titulo: 'Soluções', links: ['Engenharia e conformidade', 'Eletrônica embarcada', 'Automação industrial e IoT', 'Software, IA e integrações', 'Automação para negócios', 'Automação residencial'].map((t) => [t, '/solucoes']) },
+  { titulo: 'Áreas de atuação', links: ['Engenharia', 'Automação industrial', 'Segurança e adequação', 'Automação para negócios', 'Automação residencial'].map((t) => [t, '/solucoes']) },
   { titulo: 'Atuação', links: [['Indústria', '/industria'], ['Negócios', '/negocios'], ['Residencial', '/residencial']] },
   { titulo: 'Institucional', links: [['Sobre a NEODO', '/sobre'], ['Contato', '/contato']] },
 ];
