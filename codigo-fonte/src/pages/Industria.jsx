@@ -3,7 +3,6 @@ import Section from '../components/Section.jsx';
 import Grid from '../components/Grid.jsx';
 import PhotoCard from '../components/PhotoCard.jsx';
 import IconCard from '../components/IconCard.jsx';
-import Faq from '../components/Faq.jsx';
 import CtaBand from '../components/CtaBand.jsx';
 import Button from '../components/Button.jsx';
 import { img } from '../config/imagens.js';
@@ -45,14 +44,6 @@ export default function Industria() {
       </Section>
       <Section id="valor" title="Como geramos valor" description="Tecnologia, dados e engenharia aplicados para tornar a sua indústria mais produtiva, segura e competitiva.">
         <Grid min={250} gap={18}>{valor.map(([icon, title, text], i) => <IconCard key={title} index={i} icon={icon} title={title} text={text} />)}</Grid>
-      </Section>
-      <Section id="perguntas" title="Perguntas frequentes" description="Tire suas principais dúvidas sobre nossas soluções para a indústria.">
-        <Faq items={[
-          ['A NEODO atende projetos de automação em plantas já em operação?', 'Sim. Atuamos tanto em novas plantas quanto na modernização de linhas e equipamentos existentes, com soluções que minimizam paradas e respeitam as condições da sua operação.'],
-          ['Quais tecnologias vocês utilizam nos projetos industriais?', 'A tecnologia é escolhida conforme o processo: controladores e instrumentação, hardware embarcado próprio, comunicação industrial e sem fio, plataformas de supervisão e software sob medida para dados e integração.'],
-          ['É possível integrar a automação com meus sistemas (SCADA, MES ou ERP)?', 'Sim. A integração com os sistemas que a empresa já usa faz parte do projeto, para que os dados da operação cheguem a quem decide sem retrabalho.'],
-          ['A NEODO oferece suporte após a implantação?', 'Sim. Acompanhamos a operação depois da entrega, com manutenção, ajustes e evolução da solução.'],
-        ]} />
       </Section>
       <CtaBand title={<>Modernize a sua indústria<br />com a <span className="destaque">NEODO.</span></>} />
     </>

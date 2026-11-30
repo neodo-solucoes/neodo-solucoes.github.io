@@ -3,7 +3,6 @@ import Section from '../components/Section.jsx';
 import Grid from '../components/Grid.jsx';
 import IconCard from '../components/IconCard.jsx';
 import Feature from '../components/Feature.jsx';
-import Faq from '../components/Faq.jsx';
 import CtaBand from '../components/CtaBand.jsx';
 import Button from '../components/Button.jsx';
 import { img } from '../config/imagens.js';
@@ -34,14 +33,6 @@ export default function Negocios() {
         <Feature image={img.featNegocios} title="Do atendimento à gestão, sem retrabalho"
           text="A NEODO entende como a empresa funciona hoje e desenvolve a tecnologia que encaixa nessa rotina."
           checks={['Atendimento automático no WhatsApp e no site', 'Dados de vendas e operação reunidos num só lugar', 'Sistemas que conversam entre si']} />
-      </Section>
-      <Section id="perguntas" title="Perguntas frequentes" description="Dúvidas comuns sobre soluções para empresas.">
-        <Faq items={[
-          ['Quanto custa um projeto?', 'Depende do escopo. Depois de entender a demanda, enviamos uma proposta com escopo, prazo e investimento.'],
-          ['Vocês atendem pequenas empresas?', 'Sim. Atendemos desde negócios pequenos até empresas maiores, com soluções do tamanho da necessidade.'],
-          ['O agente de IA pode atender pelo WhatsApp?', 'Sim. O agente pode atender no WhatsApp e no site, responder dúvidas frequentes e encaminhar para a equipe quando necessário.'],
-          ['Dá para integrar com os sistemas que já uso?', 'Na maioria dos casos, sim. Avaliamos as formas de integração que cada sistema oferece e indicamos o melhor caminho.'],
-        ]} />
       </Section>
       <CtaBand title={<>Coloque a tecnologia para<br />trabalhar pelo seu <span className="destaque">negócio.</span></>} label="Falar pelo WhatsApp" href={site.whatsapp} />
     </>

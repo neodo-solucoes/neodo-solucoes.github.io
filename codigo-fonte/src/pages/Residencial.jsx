@@ -3,7 +3,6 @@ import Section from '../components/Section.jsx';
 import Grid from '../components/Grid.jsx';
 import IconCard from '../components/IconCard.jsx';
 import Feature from '../components/Feature.jsx';
-import Faq from '../components/Faq.jsx';
 import CtaBand from '../components/CtaBand.jsx';
 import Button from '../components/Button.jsx';
 import { img } from '../config/imagens.js';
@@ -34,14 +33,6 @@ export default function Residencial() {
         <Feature image={img.featResidencial} title="Uma casa pensada para o seu jeito de viver"
           text="A NEODO avalia o imóvel, entende a rotina dos moradores e propõe só o que faz sentido para a casa."
           checks={['Instalação elétrica segura e bem dimensionada', 'Automação que funciona com ou sem internet, conforme o projeto', 'Controle pelo celular e por voz']} />
-      </Section>
-      <Section id="perguntas" title="Perguntas frequentes" description="Dúvidas comuns sobre soluções para residências.">
-        <Faq items={[
-          ['É possível automatizar uma casa que já está pronta?', 'Sim. Existem soluções sem fio que dispensam quebra-quebra. Na visita técnica avaliamos o que é possível em cada ambiente.'],
-          ['Preciso trocar toda a instalação elétrica?', 'Nem sempre. Avaliamos a instalação existente e indicamos só as adequações necessárias para segurança e para a automação.'],
-          ['A automação funciona com assistentes de voz?', 'Sim. Integramos com os assistentes de voz mais usados, conforme os dispositivos escolhidos para o projeto.'],
-          ['Vocês atendem apartamentos?', 'Sim. Atendemos casas e apartamentos, em obra nova ou reforma.'],
-        ]} />
       </Section>
       <CtaBand title={<>Sua casa mais <span className="destaque">segura</span>,<br />confortável e conectada.</>} label="Falar pelo WhatsApp" href={site.whatsapp} />
     </>
