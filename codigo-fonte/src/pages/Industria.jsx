@@ -42,7 +42,7 @@ export default function Industria() {
       <Section id="aplicacoes" title="Aplicações">
         <Grid>{aplicacoes.map(([image, title, text], i) => <PhotoCard key={title} index={i} image={image} title={title} text={text} to="/contato" />)}</Grid>
       </Section>
-      <Section id="valor" title="Como geramos valor" description="Tecnologia, dados e engenharia aplicados para tornar a sua indústria mais produtiva, segura e competitiva.">
+      <Section id="valor" title="Como geramos valor">
         <Grid min={250} gap={18}>{valor.map(([icon, title, text], i) => <IconCard key={title} index={i} icon={icon} title={title} text={text} />)}</Grid>
       </Section>
       <CtaBand title={<>Modernize a sua indústria<br />com a <span className="destaque">NEODO.</span></>} />

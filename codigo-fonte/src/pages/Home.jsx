@@ -29,14 +29,14 @@ export default function Home() {
         <Button to="/contato" variant="contorno">Falar com a NEODO</Button>
       </Hero>
 
-      <Section id="onde-atuamos" title="Onde atuamos" description="Soluções de engenharia e tecnologia que geram eficiência, segurança e valor em diferentes contextos.">
+      <Section id="onde-atuamos" title="Onde atuamos">
         <Grid>{segmentos.map((s, i) => <PhotoCard key={s.title} index={i} {...s} />)}</Grid>
       </Section>
 
       <Carrossel id="competencias" title="Áreas de atuação"
         itens={competencias.map(([, title, text]) => ({ title, text, image: fotosAreas[title], servicos: servicos[title] }))} />
 
-      <Section id="como-trabalhamos" title="Como trabalhamos" description="Um processo estruturado, do entendimento da demanda ao suporte contínuo, com foco em resultado para o seu negócio.">
+      <Section id="como-trabalhamos" title="Como trabalhamos">
         <Steps items={[
           { icon: 'search', title: 'Diagnóstico', text: 'Entendemos sua demanda, processos e objetivos.' },
           { icon: 'layers', title: 'Projeto', text: 'Desenhamos a melhor solução técnica e tecnológica.' },

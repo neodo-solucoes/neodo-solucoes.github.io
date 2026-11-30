@@ -18,7 +18,7 @@ export default function Contato() {
         <Button href={site.whatsapp} icon="whatsapp" arrow={false}>Falar pelo WhatsApp</Button>
       </Hero>
 
-      <Section id="canais" title="Canais de atendimento" description="Escolha o canal ideal para falar com a NEODO. Entendemos sua necessidade e indicamos a melhor solução.">
+      <Section id="canais" title="Canais de atendimento">
         <Grid min={300} gap={18}>
           <IconCard index={0} icon="whatsapp" title="WhatsApp" text={`Atendimento rápido e direto pelo ${site.telefone}.`} href={site.whatsapp} />
           <IconCard index={1} icon="mail" title="E-mail" text={`Envie sua demanda com os detalhes do projeto para ${site.email}.`} href={`mailto:${site.email}`} />
