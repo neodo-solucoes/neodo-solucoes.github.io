@@ -6,7 +6,6 @@ import logo from '../assets/logo/logo.svg';
 import logoNegativo from '../assets/logo/logo-negativo.svg';
 
 import heroHome from '../assets/img/capa-home.jpg';
-import heroSolucoes from '../assets/img/hero-solucoes.jpg';
 import heroIndustria from '../assets/img/capa-industria.jpg';
 import heroSobre from '../assets/img/capa-sobre.jpg';
 import heroContato from '../assets/img/capa-contato.jpg';
@@ -16,16 +15,10 @@ import capaResidencial from '../assets/img/capa-residencial.jpg';
 import segNegocios from '../assets/img/seg-negocios.jpg';
 import capaNegocios from '../assets/img/capa-negocios.jpg';
 import cardNegocios from '../assets/img/card-negocios.jpg';
-import appMonitoramento from '../assets/img/app-monitoramento.jpg';
-import appRetrofit from '../assets/img/app-retrofit.jpg';
-import appDados from '../assets/img/app-dados.jpg';
 import exPaineis from '../assets/img/ex-paineis.jpg';
-import exMonitoramento from '../assets/img/ex-monitoramento.jpg';
-import exConectados from '../assets/img/ex-conectados.jpg';
 import indAutomacao from '../assets/img/ind-automacao.jpg';
 import indRetrofit from '../assets/img/ind-retrofit.jpg';
 import indIot from '../assets/img/ind-iot.jpg';
-import indVisao from '../assets/img/ind-visao.jpg';
 import indDashboards from '../assets/img/ind-dashboards.jpg';
 import indIntegracao from '../assets/img/ind-integracao.jpg';
 import indLinha from '../assets/img/ind-linha.jpg';
@@ -41,7 +34,6 @@ export const logos = {
 
 export const img = {
   heroHome: { src: heroHome, alt: 'Braço robótico amarelo sobre esteira com peças metálicas, à frente de um globo digital e de ícones de nuvem, dados, gráficos, automação e IA', posicao: '100% center' },
-  heroSolucoes: { src: heroSolucoes, alt: 'Painel elétrico aberto ao lado de monitor com indicadores industriais' },
   heroIndustria: { src: heroIndustria, alt: 'Linha de produção automatizada com braço robótico amarelo e câmera de inspeção sobre a esteira', posicao: '72% center' },
   heroSobre: { src: heroSobre, alt: 'Equipe de engenharia da NEODO analisando o modelo 3D de uma peça em monitor, dentro de uma fábrica', posicao: '80% center' },
   heroContato: { src: heroContato, alt: 'Consultor da NEODO mostrando uma proposta no tablet para um cliente', posicao: '85% center' },
@@ -53,16 +45,10 @@ export const img = {
   featResidencial: { src: segResidencial, alt: 'Residência moderna iluminada ao anoitecer' },
   segNegocios: { src: cardNegocios, alt: 'Atendente de loja de tecnologia ajudando uma cliente no balcão' },
   featNegocios: { src: segNegocios, alt: 'Fachada de edifício comercial com escritórios iluminados' },
-  appMonitoramento: { src: appMonitoramento, alt: 'Técnico acompanhando indicadores de produção em vários monitores' },
-  appRetrofit: { src: appRetrofit, alt: 'Motor elétrico industrial em close' },
-  appDados: { src: appDados, alt: 'Notebook exibindo painel de indicadores em ambiente industrial' },
   exPaineis: { src: exPaineis, alt: 'Painel elétrico organizado com tela de controle' },
-  exMonitoramento: { src: exMonitoramento, alt: 'Técnico analisando dados em vários monitores' },
-  exConectados: { src: exConectados, alt: 'Motor industrial com sensor sem fio acoplado' },
   indAutomacao: { src: indAutomacao, alt: 'Braço robótico amarelo em célula de produção' },
   indRetrofit: { src: indRetrofit, alt: 'Motor industrial azul acoplado a redutor' },
   indIot: { src: indIot, alt: 'Sensor sem fio instalado junto a uma esteira' },
-  indVisao: { src: indVisao, alt: 'Câmera industrial inspecionando peças em esteira' },
   indDashboards: { src: indDashboards, alt: 'Monitores com painéis de indicadores de produção' },
   indIntegracao: { src: indIntegracao, alt: 'Painel elétrico com bornes e disjuntores organizados' },
   indLinha: { src: indLinha, alt: 'Esteira de produção com câmera de inspeção' },

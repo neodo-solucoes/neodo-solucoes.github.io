@@ -26,8 +26,7 @@ export const menu = [
 // Título e descrição de cada página (aparecem no Google e na aba do navegador).
 export const routes = [
   { path: '/', title: 'NEODO Soluções Inteligentes | Engenharia, automação e tecnologia', description: site.descricao },
-  { path: '/solucoes', title: 'Soluções', description: 'Engenharia eletrotécnica, automação industrial, segurança e adequação, automação para negócios e automação residencial.' },
-  { path: '/industria', title: 'Indústria', description: 'Automação industrial, retrofit, IoT, visão computacional, dashboards e integração de sistemas para a sua indústria.' },
+  { path: '/industria', title: 'Indústria', description: 'Automação industrial, retrofit, IoT, adequação às NRs, dashboards e integração de sistemas para a sua indústria.' },
   { path: '/negocios', title: 'Negócios', description: 'Automação de atendimento, processos operacionais e integração de sistemas para empresas.' },
   { path: '/residencial', title: 'Residencial', description: 'Automação residencial, controle de ambientes, câmeras e soluções de segurança para a sua casa.' },
   { path: '/sobre', title: 'Sobre', description: 'Conheça a NEODO: engenharia e tecnologia integradas para resolver problemas reais.' },

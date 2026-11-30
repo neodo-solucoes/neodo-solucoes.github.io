@@ -159,7 +159,7 @@ a.card:hover .card__seta { transform: translateX(5px); }
 
 /* ---------- Etapas ---------- */
 .etapas { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 14px; }
-.etapa { flex: 1 1 220px; min-width: 0; padding: 22px; display: flex; gap: 16px; align-items: flex-start; }
+.etapa { flex: 1 1 160px; min-width: 0; padding: 20px 18px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
 .etapa:hover { transform: translateY(-5px); box-shadow: var(--sombra-hover); border-color: var(--cor-amarelo); }
 .etapa h3 { font-size: 17px; font-weight: 700; }
 .etapa p { margin-top: 6px; font-size: 14px; line-height: 1.5; color: var(--cor-texto-suave); }

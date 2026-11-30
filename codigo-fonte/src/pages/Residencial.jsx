@@ -3,7 +3,6 @@ import Section from '../components/Section.jsx';
 import Grid from '../components/Grid.jsx';
 import IconCard from '../components/IconCard.jsx';
 import Feature from '../components/Feature.jsx';
-import Steps from '../components/Steps.jsx';
 import Faq from '../components/Faq.jsx';
 import CtaBand from '../components/CtaBand.jsx';
 import Button from '../components/Button.jsx';
@@ -35,14 +34,6 @@ export default function Residencial() {
         <Feature image={img.featResidencial} title="Uma casa pensada para o seu jeito de viver"
           text="A NEODO avalia o imóvel, entende a rotina dos moradores e propõe só o que faz sentido para a casa."
           checks={['Instalação elétrica segura e bem dimensionada', 'Automação que funciona com ou sem internet, conforme o projeto', 'Controle pelo celular e por voz']} />
-      </Section>
-      <Section id="como-funciona" title="Como funciona" description="Um processo simples, do primeiro contato à casa funcionando.">
-        <Steps items={[
-          { icon: 'search', title: 'Visita técnica', text: 'Conhecemos o imóvel, a rotina e o que você quer resolver.' },
-          { icon: 'layers', title: 'Projeto', text: 'Definimos a solução, os equipamentos e o orçamento.' },
-          { icon: 'gear', title: 'Instalação', text: 'Executamos com cuidado, testes e organização.' },
-          { icon: 'headset', title: 'Suporte', text: 'Ensinamos a usar e acompanhamos depois da entrega.' },
-        ]} />
       </Section>
       <Section id="perguntas" title="Perguntas frequentes" description="Dúvidas comuns sobre soluções para residências.">
         <Faq items={[

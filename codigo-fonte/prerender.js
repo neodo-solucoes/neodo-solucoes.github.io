@@ -27,6 +27,10 @@ for (const r of [...routes, { path: '/404', title: 'Página não encontrada', de
     `<meta property="og:title" content="${esc(title)}" />`,
     `<meta property="og:description" content="${esc(r.description)}" />`,
     `<meta property="og:url" content="${url}" />`,
+    `<meta property="og:image" content="${site.dominio}/og-neodo.png" />`,
+    `<meta property="og:image:width" content="1200" />`,
+    `<meta property="og:image:height" content="630" />`,
+    `<meta name="twitter:card" content="summary_large_image" />`,
     `<script type="application/ld+json">${JSON.stringify({
       '@context': 'https://schema.org', '@type': 'Organization', name: site.nome, legalName: site.razaoSocial,
       url: site.dominio, email: site.email, telephone: site.telefoneIntl, taxID: site.cnpj, sameAs: [site.linkedin],

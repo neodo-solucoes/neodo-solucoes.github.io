@@ -40,6 +40,8 @@ jobs:
       - name: Copy generated site to GitHub Pages root
         if: github.event_name == 'push'
         run: |
+          # Apaga o site gerado anterior (páginas removidas e arquivos antigos) antes de copiar o novo.
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name .github ! -name codigo-fonte ! -name README.md -exec rm -rf {} +
           cp -a codigo-fonte/dist/site/. .
           git add -A -- . ':!codigo-fonte' ':!.github' ':!README.md'
           if git diff --cached --quiet; then

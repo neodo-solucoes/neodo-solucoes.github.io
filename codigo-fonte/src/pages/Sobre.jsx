@@ -3,7 +3,6 @@ import Section from '../components/Section.jsx';
 import Grid from '../components/Grid.jsx';
 import PhotoCard from '../components/PhotoCard.jsx';
 import IconCard from '../components/IconCard.jsx';
-import Steps from '../components/Steps.jsx';
 import Faq from '../components/Faq.jsx';
 import CtaBand from '../components/CtaBand.jsx';
 import Button from '../components/Button.jsx';
@@ -24,7 +23,7 @@ export default function Sobre() {
       <Hero image={img.heroSobre}
         title={<>Engenharia e tecnologia para <span className="destaque">resolver problemas reais.</span></>}
         text="A NEODO integra competências de elétrica, eletrônica, automação, software e inteligência artificial em uma abordagem única.">
-        <Button to="/solucoes">Conheça nossas soluções</Button>
+        <Button href="/#competencias">Conheça nossas soluções</Button>
         <Button to="/contato" variant="contorno">Entrar em contato</Button>
       </Hero>
       <Section id="quem-somos" title="Quem somos">
@@ -36,14 +35,6 @@ export default function Sobre() {
           </div>
           <div className="quem__img-wrap"><img className="quem__img" src={img.sobreBancada.src} alt={img.sobreBancada.alt} loading="lazy" /></div>
         </Reveal>
-      </Section>
-      <Section id="abordagem" title="Nossa abordagem" description="Um processo completo e colaborativo, da compreensão do desafio à evolução da solução.">
-        <Steps items={[
-          { icon: 'search', title: 'Diagnóstico', text: 'Entendimento profundo do contexto, dos requisitos e dos desafios do cliente.' },
-          { icon: 'layers', title: 'Projeto', text: 'Desenvolvimento da solução técnica, com arquitetura, tecnologias e viabilidade.' },
-          { icon: 'gear', title: 'Execução', text: 'Implantação com qualidade, integração e testes rigorosos.' },
-          { icon: 'refresh', title: 'Evolução contínua', text: 'Acompanhamento, otimização e expansão conforme novas necessidades.' },
-        ]} />
       </Section>
       <Section id="diferenciais" title="Diferenciais" description="O que nos torna um parceiro estratégico em engenharia e tecnologia.">
         <Grid min={250} gap={18}>{diferenciais.map(([icon, title, text], i) => <IconCard key={title} index={i} icon={icon} title={title} text={text} />)}</Grid>

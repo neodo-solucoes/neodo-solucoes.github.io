@@ -3,7 +3,7 @@ import Icon from './Icon.jsx';
 import Button from './Button.jsx';
 import { site } from '../config/site.js';
 
-const AREAS = ['Indústria', 'Negócios', 'Residencial', 'Automação', 'Software', 'Inteligência artificial'];
+const AREAS = ['Engenharia', 'Automação industrial', 'Segurança e adequação', 'Automação para negócios', 'Automação residencial'];
 const VAZIO = { nome: '', empresa: '', email: '', telefone: '', area: '', demanda: '' };
 
 // Formulário de contato. Envia para o e-mail configurado em src/config/site.js (serviço FormSubmit).

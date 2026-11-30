@@ -9,21 +9,15 @@ import CtaBand from '../components/CtaBand.jsx';
 import Button from '../components/Button.jsx';
 import { img } from '../config/imagens.js';
 import { segmentos } from './_shared.js';
-import { competencias } from './_servicos.js';
-
-const aplicacoes = [
-  [img.appMonitoramento, 'Monitoramento de produção', 'Acompanhamento em tempo real de máquinas, processos e indicadores críticos.'],
-  [img.appRetrofit, 'Retrofit de equipamentos', 'Modernização de máquinas e sistemas, ampliando desempenho, segurança e vida útil.'],
-  [img.appDados, 'Operação inteligente de dados', 'Coleta, análise e uso de dados para decisões mais rápidas, eficientes e assertivas.'],
-];
+import { competencias, servicos } from './_servicos.js';
 
 export default function Home() {
   return (
     <>
       <Hero image={img.heroHome}
-        title={<>Soluções inteligentes <span className="destaque">para cada necessidade.</span></>}
+        title={<>Soluções inteligentes <span className="destaque">para sua necessidade.</span></>}
         text="Engenharia e tecnologia integradas para transformar desafios em soluções eficientes, conectadas e seguras.">
-        <Button to="/solucoes">Conheça nossas soluções</Button>
+        <Button href="#competencias">Conheça nossas soluções</Button>
         <Button to="/contato" variant="contorno">Falar com a NEODO</Button>
       </Hero>
 
@@ -32,18 +26,16 @@ export default function Home() {
       </Section>
 
       <Section id="competencias" title="Áreas de atuação" description="Engenharia e tecnologia integradas para desenvolver soluções eficientes, seguras e inteligentes.">
-        <Grid className="grade--areas" min={320} gap={18}>{competencias.map(([icon, title, text], i) => <IconCard key={title} index={i} icon={icon} title={title} text={text} to="/solucoes" />)}</Grid>
+        <Grid className="grade--areas" min={320} gap={18}>{competencias.map(([icon, title, text], i) => <IconCard key={title} index={i} icon={icon} title={title} text={text} servicos={servicos[title]} />)}</Grid>
       </Section>
 
-      <Section id="aplicacoes" title="Aplicações" description="Tecnologia na prática, aplicada à operação, à modernização de equipamentos e ao uso inteligente de dados.">
-        <Grid>{aplicacoes.map(([image, title, text], i) => <PhotoCard key={title} index={i} image={image} title={title} text={text} to="/solucoes" />)}</Grid>
-      </Section>
 
       <Section id="como-trabalhamos" title="Como trabalhamos" description="Um processo estruturado, do entendimento da demanda ao suporte contínuo, com foco em resultado para o seu negócio.">
         <Steps items={[
           { icon: 'search', title: 'Diagnóstico', text: 'Entendemos sua demanda, processos e objetivos.' },
           { icon: 'layers', title: 'Projeto', text: 'Desenhamos a melhor solução técnica e tecnológica.' },
-          { icon: 'gear', title: 'Execução', text: 'Implementamos com qualidade, segurança e controle.' },
+          { icon: 'cpu', title: 'Desenvolvimento', text: 'Desenvolvemos hardware, firmware, software e painéis, com testes antes da entrega.' },
+          { icon: 'gear', title: 'Implementação', text: 'Instalamos, configuramos, integramos e comissionamos a solução.' },
           { icon: 'headset', title: 'Suporte', text: 'Acompanhamos, mantemos e evoluímos a solução.' },
         ]} />
       </Section>

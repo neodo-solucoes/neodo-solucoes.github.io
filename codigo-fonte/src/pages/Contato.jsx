@@ -2,7 +2,6 @@ import Hero from '../components/Hero.jsx';
 import Section from '../components/Section.jsx';
 import Grid from '../components/Grid.jsx';
 import IconCard from '../components/IconCard.jsx';
-import Steps from '../components/Steps.jsx';
 import CtaBand from '../components/CtaBand.jsx';
 import Button from '../components/Button.jsx';
 import Reveal from '../components/Reveal.jsx';
@@ -10,15 +9,8 @@ import Icon from '../components/Icon.jsx';
 import ContactForm from '../components/ContactForm.jsx';
 import { img } from '../config/imagens.js';
 import { site } from '../config/site.js';
+import { competencias } from './_servicos.js';
 
-const areas = [
-  ['factory', 'Indústria', 'Automação, monitoramento e digitalização de processos.', '/industria'],
-  ['briefcase', 'Negócios', 'Infraestrutura, tecnologia e sistemas inteligentes para escritórios, comércios e serviços.', '/negocios'],
-  ['home', 'Residencial', 'Soluções elétricas, automação e conectividade para mais conforto.', '/residencial'],
-  ['arm', 'Automação', 'Controle, supervisão e integração de processos e equipamentos.', '/solucoes'],
-  ['code', 'Software', 'Sistemas sob medida e integração com equipamentos e dados.', '/solucoes'],
-  ['brain', 'IA', 'Análise de dados, previsões e otimização para operações mais inteligentes.', '/solucoes'],
-];
 
 export default function Contato() {
   return (
@@ -58,15 +50,7 @@ export default function Contato() {
       </section>
 
       <Section id="areas" title="Áreas de interesse" description="Selecione no formulário o tema relacionado à sua demanda. Outros detalhes podem ir no campo de descrição.">
-        <Grid min={300} gap={18}>{areas.map(([icon, title, text, to], i) => <IconCard key={title} index={i} icon={icon} title={title} text={text} to={to} />)}</Grid>
-      </Section>
-
-      <Section id="atendimento" title="Como funciona o atendimento" description="Um processo simples e ágil, com foco em entender sua necessidade para propor a melhor solução.">
-        <Steps items={[
-          { icon: 'message', title: 'Resposta inicial', text: 'Confirmamos o recebimento da sua demanda e alinhamos os próximos passos.' },
-          { icon: 'gear', title: 'Avaliação técnica', text: 'Analisamos o cenário, os requisitos e os objetivos da sua solução.' },
-          { icon: 'file', title: 'Proposta', text: 'Apresentamos a solução recomendada, com escopo, prazos e próximos passos.' },
-        ]} />
+        <Grid className="grade--areas" min={320} gap={18}>{competencias.map(([icon, title, text], i) => <IconCard key={title} index={i} icon={icon} title={title} text={text} />)}</Grid>
       </Section>
 
       <CtaBand title={<>Pronto para dar o próximo passo?<br />Solicite uma proposta com a <span className="destaque">NEODO.</span></>} href="#formulario" />

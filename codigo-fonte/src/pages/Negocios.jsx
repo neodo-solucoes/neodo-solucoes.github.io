@@ -3,7 +3,6 @@ import Section from '../components/Section.jsx';
 import Grid from '../components/Grid.jsx';
 import IconCard from '../components/IconCard.jsx';
 import Feature from '../components/Feature.jsx';
-import Steps from '../components/Steps.jsx';
 import Faq from '../components/Faq.jsx';
 import CtaBand from '../components/CtaBand.jsx';
 import Button from '../components/Button.jsx';
@@ -35,14 +34,6 @@ export default function Negocios() {
         <Feature image={img.featNegocios} title="Do atendimento à gestão, sem retrabalho"
           text="A NEODO entende como a empresa funciona hoje e desenvolve a tecnologia que encaixa nessa rotina."
           checks={['Atendimento automático no WhatsApp e no site', 'Dados de vendas e operação reunidos num só lugar', 'Sistemas que conversam entre si']} />
-      </Section>
-      <Section id="como-trabalhamos" title="Como trabalhamos" description="Um processo direto, com escopo e prazos claros desde o início.">
-        <Steps items={[
-          { icon: 'search', title: 'Diagnóstico', text: 'Entendemos o negócio, os processos e onde a tecnologia ajuda.' },
-          { icon: 'file', title: 'Proposta', text: 'Apresentamos a solução com escopo, prazo e investimento.' },
-          { icon: 'code', title: 'Desenvolvimento', text: 'Construímos, testamos e colocamos em operação.' },
-          { icon: 'headset', title: 'Suporte', text: 'Acompanhamos, ajustamos e evoluímos a solução.' },
-        ]} />
       </Section>
       <Section id="perguntas" title="Perguntas frequentes" description="Dúvidas comuns sobre soluções para empresas.">
         <Faq items={[
