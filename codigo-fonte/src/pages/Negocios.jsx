@@ -1,20 +1,20 @@
 import Hero from '../components/Hero.jsx';
 import Section from '../components/Section.jsx';
 import Grid from '../components/Grid.jsx';
-import IconCard from '../components/IconCard.jsx';
-import Feature from '../components/Feature.jsx';
+import PhotoCard from '../components/PhotoCard.jsx';
 import CtaBand from '../components/CtaBand.jsx';
 import Button from '../components/Button.jsx';
 import { img } from '../config/imagens.js';
 import { site } from '../config/site.js';
 
+// Um card por serviço (os mesmos serviços da janela da Home). Para trocar a foto de um card, troque img.xxx.
 const solucoes = [
-  ['code', 'Software sob demanda', 'Sistemas web e aplicativos feitos para o processo da sua empresa, não o contrário.'],
-  ['brain', 'Agentes de IA para atendimento', 'Assistentes que respondem clientes no WhatsApp e no site, a qualquer hora, e passam para a equipe quando precisa.'],
-  ['refresh', 'Integrações e automação', 'Conexão entre sistemas, planilhas e plataformas, eliminando digitação repetida e retrabalho.'],
-  ['layers', 'Sites e presença digital', 'Sites rápidos e profissionais, prontos para aparecer nas buscas e gerar contatos.'],
-  ['shield', 'Câmeras e segurança', 'Monitoramento por câmeras e sensores, com acesso remoto e alertas.'],
-  ['zap', 'Infraestrutura elétrica', 'Instalações e adequações elétricas para escritórios, lojas e salas comerciais.'],
+  [img.heroNegocios, 'message', 'Automação de atendimento em canais digitais', 'Atendimento automático no WhatsApp e no site, com passagem para a equipe quando preciso.'],
+  [img.areaNegocios, 'refresh', 'Automação de rotinas administrativas e operacionais', 'Tarefas repetitivas feitas automaticamente, sem digitação nem retrabalho.'],
+  [img.contatoNotebook, 'network', 'Integração entre sistemas e plataformas utilizados pela empresa', 'Sistemas, planilhas e plataformas trocando dados entre si.'],
+  [img.areaNegocios, 'layers', 'Automação de fluxos de trabalho e processos internos', 'Etapas de aprovação, cadastro e comunicação organizadas e automatizadas.'],
+  [img.featNegocios, 'code', 'Sistemas sob medida para apoiar a operação do negócio', 'Sistemas web e aplicativos feitos para o processo da sua empresa.'],
+  [img.segNegocios, 'shield', 'Monitoramento, câmeras e alertas de segurança', 'Câmeras e sensores com acesso remoto e alertas no celular.'],
 ];
 
 export default function Negocios() {
@@ -26,13 +26,8 @@ export default function Negocios() {
         <Button href={site.whatsapp} icon="whatsapp" arrow={false}>Falar pelo WhatsApp</Button>
         <Button href="#solucoes" variant="contorno">Ver soluções</Button>
       </Hero>
-      <Section id="solucoes" title="Soluções para negócios">
-        <Grid min={320} gap={18}>{solucoes.map(([icon, title, text], i) => <IconCard key={title} index={i} icon={icon} title={title} text={text} />)}</Grid>
-      </Section>
-      <Section id="ganhos" title="Mais tempo para o que importa">
-        <Feature image={img.featNegocios} title="Do atendimento à gestão, sem retrabalho"
-          text="A NEODO entende como a empresa funciona hoje e desenvolve a tecnologia que encaixa nessa rotina."
-          checks={['Atendimento automático no WhatsApp e no site', 'Dados de vendas e operação reunidos num só lugar', 'Sistemas que conversam entre si']} />
+      <Section id="solucoes" title="Soluções">
+        <Grid>{solucoes.map(([image, icon, title, text], i) => <PhotoCard key={title} index={i} image={image} icon={icon} title={title} text={text} to="/contato" />)}</Grid>
       </Section>
       <CtaBand title={<>Coloque a tecnologia para<br />trabalhar pelo seu <span className="destaque">negócio.</span></>} label="Falar pelo WhatsApp" href={site.whatsapp} />
     </>
