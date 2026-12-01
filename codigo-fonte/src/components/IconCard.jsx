@@ -16,7 +16,7 @@ export default function IconCard({ icon, title, text, to, href, servicos, index 
           <h3 className="card__titulo">{title}</h3>
           {(to || href) && <Icon name="arrow" size={18} strokeWidth={2} className="card__seta" />}
         </div>
-        <p className="card__texto">{text}</p>
+        {text && <p className="card__texto">{text}</p>}
         {servicos && <span className="card__ver">Ver serviços <Icon name="arrow" size={16} strokeWidth={2} className="card__seta" /></span>}
       </div>
     </>
